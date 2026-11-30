@@ -1,6 +1,15 @@
 {
   "weeks": [
     {
+      "id": "2026-W49",
+      "date": "30. November 2026",
+      "service": "Amazon Prime Video",
+      "service_slug": "prime",
+      "theme": "perfekte Serien für einen Binge-Marathon",
+      "theme_short": "Binge-worthy",
+      "file": "2026-W49-prime.json"
+    },
+    {
       "id": "2026-W48",
       "date": "23. November 2026",
       "service": "Netflix",
@@ -317,9 +326,13 @@
     }
   ],
   "stats": {
-    "total_picks": 165,
-    "total_weeks": 35,
+    "total_picks": 170,
+    "total_weeks": 36,
     "genres": {
+      "Action/Superhelden-Drama": 2,
+      "Komödie/Drama": 4,
+      "Drama": 3,
+      "Thriller/Komödie": 1,
       "Western/Drama": 6,
       "Science Fiction/Mystery": 2,
       "Psychologisches Drama/Sci-Fi": 1,
@@ -336,7 +349,6 @@
       "Thriller/Crime": 1,
       "Drama/Sport": 1,
       "Drama/Musical": 1,
-      "Komödie/Drama": 2,
       "Drama/Biografie": 2,
       "Sci-Fi/Komödie/Drama": 1,
       "Crime Thriller/Drama": 2,
@@ -365,7 +377,6 @@
       "Horror/Drama": 2,
       "Political Thriller/Drama": 4,
       "Action/Superhero/Drama": 1,
-      "Drama": 2,
       "Drama/Tech": 1,
       "Horror/Mystery": 1,
       "Crime/Drama": 2,
@@ -402,7 +413,6 @@
       "Fantasy/Komödie": 1,
       "Dark Comedy/Science Fiction": 1,
       "Crime/Drama/Thriller": 1,
-      "Action/Superhelden-Drama": 1,
       "Crime Drama/Mystery": 1,
       "Science-Fiction, Horror, Drama": 1,
       "Drama, Biografie, Geschichte": 1,
@@ -420,6 +430,6 @@
       "Crime Thriller / Drama": 1,
       "Thriller / Drama / Dystopie": 1
     },
-    "last_updated": "2026-11-23T20:40:21.571989"
+    "last_updated": "2026-11-30T21:45:14.275555"
   }
 }

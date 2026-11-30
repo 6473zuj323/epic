@@ -1,54 +1,54 @@
 {
-  "id": "2026-W48",
-  "generated": "2026-11-23T20:40:21.571989",
-  "date_formatted": "23. November 2026",
-  "week": 48,
+  "id": "2026-W49",
+  "generated": "2026-11-30T21:45:14.275555",
+  "date_formatted": "30. November 2026",
+  "week": 49,
   "year": 2026,
-  "service": "Netflix",
-  "service_slug": "netflix",
-  "next_service": "Prime Video",
-  "theme": "unterschätzte Serien, die kaum jemand kennt",
-  "theme_short": "Geheimtipps",
+  "service": "Amazon Prime Video",
+  "service_slug": "prime",
+  "next_service": "Netflix",
+  "theme": "perfekte Serien für einen Binge-Marathon",
+  "theme_short": "Binge-worthy",
   "picks": [
     {
       "rank": 1,
-      "title": "Godless",
-      "year": "2017",
-      "rating": 8.2,
-      "genre": "Western/Drama",
-      "description": "Diese unterschätzte Western-Serie spielt in einer ungewöhnlichen Bergbaustadt, die von Frauen regiert wird. Ein Outlaw versteckt sich dort und muss lernen, seinen Platz in dieser matriarchalischen Gesellschaft zu finden. Die Serie besticht durch ihre visuell atemberaubende Cinematografie, starke weibliche Charaktere und eine düstere, atmosphärische Erzählung. Sie verbindet klassische Western-Elemente mit modernen Themen von Macht und Gerechtigkeit. Die einzelnen Episoden sind kunstvoll inszeniert wie Filme, mit packenden Action-Sequenzen und tiefgreifendem Character-Entwicklung. Trotz ihrer Qualität blieb Godless unter dem Radar vieler Zuschauer."
+      "title": "The Boys",
+      "year": "2019",
+      "rating": 8.7,
+      "genre": "Action/Superhelden-Drama",
+      "description": "The Boys bietet eine düstere, subversive Dekonstruktion des Superhelden-Genres. Die Serie folgt einer Gruppe gewöhnlicher Menschen, die gegen korrupte, machtgierige Superhelden kämpfen, die von einem großen Konzern kontrolliert werden. Mit extremer Gewalt, schwarzem Humor und politischen Untertönen schafft die Serie eine fesselnde Balance zwischen Action und Drama. Die Charakterentwicklung ist hervorragend, besonders die psychologische Tiefe von Homelander als Antagonist. Jede Staffel eskaliert die Spannung und bietet überraschende Plot-Twists. Perfekt für Fans von Gore, Spannung und Gesellschaftskritik, die etwas Innovatives im Superhelden-Genre suchen."
     },
     {
       "rank": 2,
-      "title": "The OA",
-      "year": "2016",
-      "rating": 8.0,
-      "genre": "Science Fiction/Mystery",
-      "description": "Eine blinde Frau kehrt nach sieben Jahren mysteriös sehend zurück und erzählt von interdimensionalen Reisen und gefährlichen Experimenten. Diese surreale Serie vermischt Mystery, Science Fiction und spirituelle Elemente in einer fesselnden Erzählung. Die Show ist atmosphärisch dicht, visuell innovativ und voller rätselhafter Wendungen, die Zuschauer zum Theoretisieren einladen. Mit ihrer einzigartigen Mischung aus tanzartigen Bewegungssequenzen, kryptischen Hinweisen und tiefem Worldbuilding schuf The OA eine Cult-Fangemeinde. Leider wurde die Serie nach zwei Staffeln abgebrochen, aber die verfügbaren Episoden bieten eine unvergessliche, geheimnisvolle Reise."
+      "title": "The Marvelous Mrs. Maisel",
+      "year": "2017",
+      "rating": 8.7,
+      "genre": "Komödie/Drama",
+      "description": "Diese charmante Serie aus den 1950ern folgt Miriam 'Midge' Maisel, einer Hausfrau, die nach ihrer Scheidung zur Stand-up-Comedienne wird. Mit brillantem Schreiben, schnelltempo Dialogen und farbenfroher Ästhetik nimmt die Serie den Zuschauer mit auf eine nostalgische, doch moderne Reise. Die Serie kombiniert Humor mit emotionalen Momenten und zeigt den Kampf um Karriere und Identität in einem repressiven Zeitalter. Rachel Brosnahan's Performance ist unvergesslich. Die Show besticht durch Kreativität, Warmherzigkeit und inspirierende Botschaften über Selbstbestimmung, perfekt für Fans von intelligenter Komödie und Character-Driven Storytelling."
     },
     {
       "rank": 3,
-      "title": "Maniac",
-      "year": "2018",
-      "rating": 7.8,
-      "genre": "Psychologisches Drama/Sci-Fi",
-      "description": "Zwei Fremde nehmen an einer experimentellen klinischen Studie teil, die sie in surreale, verwirrende Träume zieht. Diese surrealistische Miniserie mit Emma Stone und Jonah Hill erforscht Einsamkeit, psychische Erkrankung und menschliche Verbindung durch absurde, farbenprächtige Szenarien. Jede Episode entführt Zuschauer in neue Welten, während Realität und Fantasie verschwimmen. Die Serie ist wild visuell, emotional tiefgreifend und doch humorvoll. Mit ihrer innovativen Regie, starken Performances und psychologischer Tiefe schafft Maniac eine einzigartige Erfahrung, die zwischen verstörendem Sci-Fi-Thriller und intimer Liebesgeschichte balanciert."
+      "title": "Fleabag",
+      "year": "2016",
+      "rating": 8.7,
+      "genre": "Komödie/Drama",
+      "description": "Fleabag ist eine revolutionäre britische Serie über eine chaotische, gewitzte junge Frau in London, die ständig direkt mit dem Zuschauer spricht. Mit ihrer Mischung aus schriller Komödie, tiefem emotionalem Kern und innovativem Format schafft die Show etwas Einzigartiges. Jede Episode ist witzig, herzzerreißend und unerwartet. Die Serie navigiert Themen wie Familie, Liebe, Karriere und Selbstzerstörung mit Cleverness und Authentizität. Der Breaking-the-Fourth-Wall-Stil macht das Erlebnis intim und persönlich. Mit nur zwei Staffeln ist sie perfekt für einen Binge-Marathon – kompakt, aber vollgepackt mit unvergesslichen Momenten, die nachwirken."
     },
     {
       "rank": 4,
-      "title": "Ozark",
-      "year": "2017",
-      "rating": 8.5,
-      "genre": "Crime Drama/Thriller",
-      "description": "Ein Finanzplaner wird in Geldwäsche für ein mexikanisches Kartell verwickelt und muss mit seiner Familie in die Ozark-Region fliehen, um ein Imperium aufzubauen. Diese spannungsgeladene Serie bietet psychologische Komplexität und moralische Ambiguität ähnlich wie Breaking Bad. Mit herausragenden Performances von Jason Bateman und Laura Linney entwickelt sich eine fesselnde Saga von Verrat, Familie und Überleben. Die Ozark-Landschaft wird selbst zur Hauptfigur, und die Spannung eskaliert kontinuierlich über vier Staffeln. Trotz ihrer Qualität und Critical Acclaim bleibt Ozark in manchen Kreisen unterschätzt – eine intelligent geschriebene Thriller-Serie, die psychologische Tiefe mit Action vereint."
+      "title": "Transparent",
+      "year": "2014",
+      "rating": 8.0,
+      "genre": "Drama",
+      "description": "Transparent erzählt die Geschichte einer Familie, deren Leben sich verändert, als der Familienvater sich als Transperson zu erkennen gibt. Die Serie ist eine tiefgreifende Erkundung von Identität, Familie und Akzeptanz mit außergewöhnlicher emotionaler Sensibilität. Jedes Familienmitglied hat eine komplexe, facettenreiche Geschichte, die in cineastischer Qualität erzählt wird. Die Performances sind intensiv und authentisch, die Dialoge prägen sich ein. Die Show behandelt schwierige Themen mit Nuance und Respekt, ohne in Melodramatik zu verfallen. Mit ihrer innovativen Erzählweise, ihrer visuellen Schönheit und ihrer wichtigen Repräsentation ist Transparent Fernsehen als Kunstform – bewegend und unvergesslich."
     },
     {
       "rank": 5,
-      "title": "Altered Carbon",
-      "year": "2018",
-      "rating": 8.0,
-      "genre": "Cyberpunk/Science Fiction",
-      "description": "In einer dystopischen Zukunft können wohlhabende Menschen ihre Bewusstseine in neue Körper transferieren. Ein ehemaliger Soldat wird für einen Millionär aufgeweckt, um dessen mysteriösen Tod zu untersuchen. Diese visuell spektakuläre Cyberpunk-Serie bietet düstere Neon-Ästhetik, komplexe Philosophie über Identität und Unsterblichkeit sowie brutale Action-Sequenzen. Die Welt ist detailliert und immersiv, mit Asian-Einflüssen und technologischer Raffinesse. Altered Carbon erforscht tiefgreifende Fragen über menschliche Natur und Klassenunterschiede. Trotz ihrer beeindruckenden Produktion und philosophischen Tiefe blieb sie im Schatten anderer Sci-Fi-Serien – eine unterschätzte Perle für Genre-Fans."
+      "title": "Patriot",
+      "year": "2015",
+      "rating": 7.9,
+      "genre": "Thriller/Komödie",
+      "description": "Patriot ist ein subtiler Spionage-Thriller mit schwarzem Humor über einen undercover CIA-Agenten, der unter falscher Identität in einer Fabrik arbeitet, während er versucht, einen nuklearen Terroranschlag zu verhindern. Die Serie brilliert durch ihre unkonventionelle Mischung aus Spannung und Absurdität, wo alltägliche Momente neben hochgestochenen Intrigenplots stehen. Die Charaktere sind exzentrisch und tiefgründig, die Dialoge clever und oft lustig. Die Pacing ist perfekt, Spannungsaufbau methodisch. Mit nur zwei kurzen Staffeln bietet die Serie maximale Effizienz für einen Marathon. Sie ist ideal für Zuschauer, die etwas Originelles, Intellektuelles und unterhaltsam Einzigartiges suchen – eine versteckte Perle."
     }
   ]
 }
