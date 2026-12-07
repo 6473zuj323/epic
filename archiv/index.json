@@ -1,6 +1,15 @@
 {
   "weeks": [
     {
+      "id": "2026-W50",
+      "date": "07. Dezember 2026",
+      "service": "Netflix",
+      "service_slug": "netflix",
+      "theme": "Serien mit überraschenden Plot-Twists",
+      "theme_short": "Plot-Twists",
+      "file": "2026-W50-netflix.json"
+    },
+    {
       "id": "2026-W49",
       "date": "30. November 2026",
       "service": "Amazon Prime Video",
@@ -326,15 +335,19 @@
     }
   ],
   "stats": {
-    "total_picks": 170,
-    "total_weeks": 36,
+    "total_picks": 175,
+    "total_weeks": 37,
     "genres": {
+      "Crime/Thriller": 2,
+      "Science Fiction/Mystery": 3,
+      "Drama/Thriller": 1,
+      "Science Fiction/Thriller": 2,
+      "Psychological Thriller": 2,
       "Action/Superhelden-Drama": 2,
       "Komödie/Drama": 4,
       "Drama": 3,
       "Thriller/Komödie": 1,
       "Western/Drama": 6,
-      "Science Fiction/Mystery": 2,
       "Psychologisches Drama/Sci-Fi": 1,
       "Crime Drama/Thriller": 1,
       "Cyberpunk/Science Fiction": 1,
@@ -389,11 +402,9 @@
       "Fantasy-Comedy": 2,
       "Comedy-Sci-Fi": 1,
       "Crime Thriller": 3,
-      "Psychological Thriller": 1,
       "Political Thriller": 1,
       "Science Fiction Thriller": 1,
       "Crime Drama Thriller": 1,
-      "Science Fiction/Thriller": 1,
       "Superhero-Action-Drama": 1,
       "Historical Drama-Thriller": 1,
       "Crime-Thriller-Drama": 1,
@@ -406,7 +417,6 @@
       "Dramedy": 1,
       "Drama/Western": 1,
       "Science-Fiction/Mystery": 1,
-      "Crime/Thriller": 1,
       "Action/Superhelden-Satire": 1,
       "Thriller/Psychologisches Drama": 1,
       "Drama/Familie": 1,
@@ -430,6 +440,6 @@
       "Crime Thriller / Drama": 1,
       "Thriller / Drama / Dystopie": 1
     },
-    "last_updated": "2026-11-30T21:45:14.275555"
+    "last_updated": "2026-12-07T22:14:17.618478"
   }
 }

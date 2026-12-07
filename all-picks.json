@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-11-30T21:45:14.275555",
-  "total": 170,
+  "last_updated": "2026-12-07T22:14:17.618478",
+  "total": 175,
   "picks": [
+    {
+      "rank": 1,
+      "title": "The Usual Suspects",
+      "year": "1995",
+      "rating": 8.5,
+      "genre": "Crime/Thriller",
+      "description": "Diese Meisterwerk des Thrillers folgt fünf Kriminellen, die sich nach einem mysteriösen Job zusammenfinden. Die Geschichte wird durch Verhöre erzählt, wobei ein scheinbar harmloser Gauner namens Verbal Kint die anderen aushorcht. Der Film ist bekannt für seinen legendären Plot-Twist in den letzten Minuten, der alles Bisherige in neuem Licht erscheinen lässt. Die Spannung baut sich kontinuierlich auf, während der Zuschauer versucht, die Wahrheit herauszufinden. Die dunkle Atmosphäre, die brillante Regie und die ausgezeichneten Performances machen dies zu einem unvergesslichen Erlebnis, das zum wiederholten Anschauen einlädt.",
+      "week_id": "2026-W50",
+      "week_date": "07. Dezember 2026",
+      "service": "Netflix",
+      "theme": "Plot-Twists"
+    },
+    {
+      "rank": 2,
+      "title": "Dark",
+      "year": "2017",
+      "rating": 8.8,
+      "genre": "Science Fiction/Mystery",
+      "description": "Diese deutsche Serie nimmt Zuschauer mit in ein komplexes Labyrinth aus Zeitreisen, verschwundenen Kindern und geheimen Verbindungen. In der fiktiven Stadt Winden verschwinden mehrere Kinder mysterös, was eine Kettenreaktion unvorstellbarer Ereignisse auslöst. Die Serie verwebt mehrere Zeitlinien geschickt miteinander und offenbart schockierende Familiengeheimnisse. Dark besticht durch seine düstere Atmosphäre, philosophische Tiefe und die brillante Handhabung von Zeitlogik. Mit jedem Plot-Twist werden bisherige Annahmen zerstört, Charaktere als völlig andere Menschen enthüllt und die Zuschauer in eine fesselnde Welt gezogen.",
+      "week_id": "2026-W50",
+      "week_date": "07. Dezember 2026",
+      "service": "Netflix",
+      "theme": "Plot-Twists"
+    },
+    {
+      "rank": 3,
+      "title": "The Sixth Sense",
+      "year": "1999",
+      "rating": 8.2,
+      "genre": "Drama/Thriller",
+      "description": "Ein ehemaliger Kinderpsychologe arbeitet mit einem verstörten Jungen zusammen, der behauptet, Tote zu sehen. Die Serie entwickelt sich zu einem psychologischen Thriller, der die Grenzen zwischen Realität und Wahrnehmung verschwimmen lässt. Die Beziehung zwischen Therapeut und Patient wird zunehmend fragwürdig, während verstörendes Material ans Licht kommt. Der Film schafft eine intensive, beklemmende Atmosphäre durch subtile Horror-Elemente und psychologische Spannung. Der berüchtigte Finale-Twist erschüttert das gesamte Narrativ und zwingt den Zuschauer, alles Vorangegangene neu zu bewerten, was zu einem völlig veränderten Verständnis führt.",
+      "week_id": "2026-W50",
+      "week_date": "07. Dezember 2026",
+      "service": "Netflix",
+      "theme": "Plot-Twists"
+    },
+    {
+      "rank": 4,
+      "title": "Inception",
+      "year": "2010",
+      "rating": 8.8,
+      "genre": "Science Fiction/Thriller",
+      "description": "Ein Meister-Dieb infiltriert Menschen in ihren Träumen, um Geheimnisse zu stehlen. Er wird beauftragt, nicht Informationen zu extrahieren, sondern eine Idee einzupflanzen - eine scheinbar unmögliche Aufgabe. Um dies zu erreichen, muss er mehrere Traumebenen durchdringen, wobei die Zeit relativ wird und Realität und Illusion verschwimmen. Der Film bietet atemberaubende visuelle Effekte, komplexe Handlung und intellektuelle Tiefe. Christopher Nolans Meisterwerk hält Zuschauer in ständiger Spannung, während ständig neue Wendungen entstehen und das ambivalente Finale mehrere Interpretationen ermöglicht.",
+      "week_id": "2026-W50",
+      "week_date": "07. Dezember 2026",
+      "service": "Netflix",
+      "theme": "Plot-Twists"
+    },
+    {
+      "rank": 5,
+      "title": "Shutter Island",
+      "year": "2010",
+      "rating": 8.2,
+      "genre": "Psychological Thriller",
+      "description": "Zwei U.S. Marshals ermitteln auf einer abgelegenen Insel nach einem Verschwinden in einer psychiatrischen Anstalt. Die Atmosphäre wird zunehmend verstörender, während Geheimnisse der Patienten und des Personals enthüllt werden. Der Film verbindet Film Noir-Ästhetik mit psychologischem Horror und stellt die Zuschauer vor eine verstörende Wahrheit. Martin Scorseses Thriller besticht durch düstere Visuals, hervorragende Performances und eine durchdringende Musik. Der explosive Plot-Twist im Finale wirft fundamentale Fragen über Wahrheit, Wahnsinn und Verdrängung auf und lässt Zuschauer schockiert zurück.",
+      "week_id": "2026-W50",
+      "week_date": "07. Dezember 2026",
+      "service": "Netflix",
+      "theme": "Plot-Twists"
+    },
     {
       "rank": 1,
       "title": "The Boys",
