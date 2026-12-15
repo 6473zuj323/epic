@@ -1,6 +1,15 @@
 {
   "weeks": [
     {
+      "id": "2026-W51",
+      "date": "15. Dezember 2026",
+      "service": "Amazon Prime Video",
+      "service_slug": "prime",
+      "theme": "europäische Serien-Geheimtipps",
+      "theme_short": "Europa",
+      "file": "2026-W51-prime.json"
+    },
+    {
       "id": "2026-W50",
       "date": "07. Dezember 2026",
       "service": "Netflix",
@@ -335,9 +344,13 @@
     }
   ],
   "stats": {
-    "total_picks": 175,
-    "total_weeks": 37,
+    "total_picks": 180,
+    "total_weeks": 38,
     "genres": {
+      "Drama/Sport": 2,
+      "Crime/Drama": 4,
+      "Thriller/Drama": 6,
+      "Heist/Thriller": 1,
       "Crime/Thriller": 2,
       "Science Fiction/Mystery": 3,
       "Drama/Thriller": 1,
@@ -360,7 +373,6 @@
       "Romance/Drama": 1,
       "Fantasy/Action": 1,
       "Thriller/Crime": 1,
-      "Drama/Sport": 1,
       "Drama/Musical": 1,
       "Drama/Biografie": 2,
       "Sci-Fi/Komödie/Drama": 1,
@@ -370,7 +382,6 @@
       "Science-Fiction Mystery Thriller": 1,
       "Action/Superhero": 2,
       "Animation/Superhero": 1,
-      "Thriller/Drama": 5,
       "Sci-Fi/Drama": 2,
       "Crime Drama": 13,
       "Documentary Series": 4,
@@ -392,7 +403,6 @@
       "Action/Superhero/Drama": 1,
       "Drama/Tech": 1,
       "Horror/Mystery": 1,
-      "Crime/Drama": 2,
       "Sci-Fi/Mystery": 1,
       "Science-Fiction/Drama": 1,
       "Science-Fiction/Horror/Drama": 2,
@@ -440,6 +450,6 @@
       "Crime Thriller / Drama": 1,
       "Thriller / Drama / Dystopie": 1
     },
-    "last_updated": "2026-12-07T22:14:17.618478"
+    "last_updated": "2026-12-15T05:49:01.717303"
   }
 }
